@@ -18,5 +18,6 @@ He maintains support for the following devices:
 | Hardware | Where | Author | Notes |
 |---|---|---|---|
 | Radeon RX 7900 XT (20 GB) | [nampham-us/citron-xt](https://github.com/nampham-us/citron-xt) | @nampham-us | See [#7](https://github.com/kazuho/citron/issues/7) |
+| Radeon RX 9070 XT (16 GB, RDNA4) | [gdexkarma/citron](https://github.com/gdexkarma/citron/tree/community) | @gdexkarma | RDNA4 cooperative-matrix layout; 128K context in 16 GB; ~167 tokens/s decode, ~290 with DFlash2 and the `k8v4` KV cache. The `rdna4` branch has the layout fix alone. See [#5](https://github.com/kazuho/citron/pull/5) |
 
 If you maintain a port, add it to this table.
